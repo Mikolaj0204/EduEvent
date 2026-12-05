@@ -6,7 +6,7 @@ import java.time.Instant;
 import java.util.UUID;
 
 public record RegistrationResponse(
-        long id,
+        Long id,
         UUID userId,
         UUID eventId,
         RegistrationStatus status,
